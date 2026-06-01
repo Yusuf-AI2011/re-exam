@@ -45,8 +45,9 @@ const EditTodo = ({ click, id, todos }) => {
           placeholder="todo"
           type="text"
         />
-        <div>
+        <div className="flex justify-center items-center gap-[20px]">
           <button
+            className="w-[100px] h-[30px] rounded-[6px] bg-red-500"
             onClick={() => {
               click({
                 click: false,
@@ -55,7 +56,12 @@ const EditTodo = ({ click, id, todos }) => {
           >
             Cancel
           </button>
-          <button type="submit">Change</button>
+          <button
+            type="submit"
+            className="w-[100px] h-[30px] rounded-[6px] bg-green-500"
+          >
+            Change
+          </button>
         </div>
       </form>
     </div>
